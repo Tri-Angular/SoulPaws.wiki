@@ -9,7 +9,7 @@ Logotipo del equipo Triangular.
 ## Componentes del Equipo.
 - [Pablo](https://github.com/PabloES796).
 - [Ramil](https://github.com/dinho-dev).
-- [Pablo](https://github.com/lugaresdev).
+- [Lucas](https://github.com/lugaresdev).
 
 ## Descripción del Proyecto
 
