@@ -24,6 +24,5 @@ Nuestro principal objetivo en SoulPaws es facilitar la adopción de mascotas de 
 - **Perfiles de Mascotas Detallados:** Cada mascota tiene su propio perfil completo con fotos, descripciones detalladas y características únicas.
 - **Filtrado Avanzado:** Los usuarios pueden filtrar las mascotas según criterios específicos como la edad, tamaño y zona.
 - **Proceso de Adopción Simplificado:** SoulPaws guía a los usuarios a través del proceso de adopción, desde la búsqueda inicial hasta la solicitud y el seguimiento.
-- **Historias de Éxito:** Compartimos historias conmovedoras de adopciones exitosas para inspirar a más personas a adoptar.
 
 ¡Gracias por visitar SoulPaws en GitHub!
