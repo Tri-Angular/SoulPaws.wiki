@@ -1,4 +1,4 @@
-# Ejemplo 1: Adoptante busca un perro
+## Ejemplo 1: Adoptante busca un perro
 * **Inicio:** El usuario decide que quiere un perro.
 * **Investigación:** Busca información sobre diferentes razas y características en la webapp.
 * **Filtro:** Filtra por ubicación, tamaño, edad y características específicas.
@@ -8,7 +8,7 @@
 * **Aprobación:** Espera la aprobación del refugio.
 * **Recogida:** Conoce al perro y lo lleva a su nuevo hogar.
  
-# Ejemplo 2: Refugio registra un perro
+## Ejemplo 2: Refugio registra un perro
 * **Inicio:** El refugio recibe un perro en sus instalaciones.
 *  **Registro:** Crea un perfil del perro en la webapp con fotos, videos y descripción.
 *  **Publicación:** Publica el perfil del perro para que sea visible a los adoptantes.
